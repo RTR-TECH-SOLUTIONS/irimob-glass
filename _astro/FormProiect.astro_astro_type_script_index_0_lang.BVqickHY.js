@@ -1,0 +1,1 @@
+import{t as e}from"./formular-wa.BxNp5792.js";e();
